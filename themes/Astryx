@@ -20,3 +20,6 @@ cursor-color = #4ad0f5
 cursor-text = #0b0c0f
 selection-background = #1f5287
 selection-foreground = #d5d8da
+split-divider-color = #232530
+unfocused-split-fill = #2e303e
+unfocused-split-opacity = 0.85

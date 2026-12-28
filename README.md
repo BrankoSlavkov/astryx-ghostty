@@ -43,6 +43,8 @@ Check the setup with `ghostty +validate-config`.
 
 Background `#0b0c0f`, foreground `#d5d8da`, cursor `#4ad0f5`, selection `#1f5287`.
 
+Splits: the divider is `#232530`. Unfocused splits get a slightly lighter background and dimmer text (`#2e303e` fill at `0.85` opacity), so the focused split is the darkest one with the brightest text.
+
 ## Credits
 
 Astryx is inspired by [Celestial](https://github.com/apvarun/celestial-theme) (Horizon-derived).

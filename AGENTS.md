@@ -25,6 +25,9 @@ Undo: remove the `theme = Astryx` line and delete `~/.config/ghostty/themes/Astr
   - `palette` 0–7 come from `terminal.ansi.<colour>`, and 8–15 from `terminal.ansi.bright_<colour>`.
   - `background` and `foreground` come from `terminal.background` and `terminal.foreground`.
   - `cursor-color` comes from `players[0].cursor`.
+- Split colours are chosen for visibility, not mirrored from Zed's pane borders:
+  - `split-divider-color` is `terminal.ansi.bright_black` blended at 25% over `background`.
+  - `unfocused-split-fill` is `element.background`. Keep it lighter than `background`; otherwise an empty unfocused split looks the same as the focused one.
 - Ghostty colours have no alpha channel. Blend Zed's alpha colours over the background `#0b0c0f`. For example, `selection-background` is Zed's `#3399ff7f` blended, which gives `#1f5287`.
 - After editing, validate the file directly: write a temp config containing `theme = /absolute/path/to/themes/Astryx`, then run `ghostty +validate-config --config-file=<temp config>`. Unknown keys fail validation, so stick to standard theme keys.
 - Keep the README's palette table and install steps in sync with the theme file.
